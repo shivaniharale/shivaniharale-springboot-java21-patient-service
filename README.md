@@ -32,3 +32,4 @@ DTOs are used to separate API contracts from persistence entities.
 Indexed lookup:
 ```sql
 SELECT * FROM patient WHERE email = ?;
+# shivaniharale-springboot-java21-patient-service
